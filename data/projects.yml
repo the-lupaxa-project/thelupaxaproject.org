@@ -1780,6 +1780,28 @@
   version: "0.1.2"
   released_date: "2026-10-07T09:27:12"
 
+- id: jantiscrape
+  published: true
+  name: Jantiscrape
+  icon: material-source-repository
+  publish_date: "2026-12-07T13:52:42"
+  description: >-
+    A jQuery plugin that fills in email addresses after the page loads. A scraper that only reads the
+    first HTML misses them.
+  categories:
+    - Antiscrape
+    - Email
+    - jQuery
+    - Web
+  language: JavaScript
+  organisation: Web Toolbox
+  logo: assets/images/organisations/organisation-web-toolbox-logo.png
+  logo_alt: Web Toolbox
+  repository: https://github.com/lupaxa-web-toolbox/jantiscrape
+  banner: released
+  version: "0.1.0"
+  released_date: "2026-12-07T14:35:55"
+
 - id: javascript-lint
   published: true
   name: JavaScript Lint
