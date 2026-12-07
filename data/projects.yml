@@ -42,6 +42,29 @@
   version: "0.1.2"
   released_date: "2026-11-20T10:24:59"
 
+- id: ansicolour
+  published: true
+  name: Ansicolour
+  icon: material-source-repository
+  publish_date: "2026-12-06T23:36:55"
+  description: >-
+    Apply ANSI colours, text styles, and formatting to terminal output. The colour and style are
+    added to the text you print.
+  categories:
+    - ANSI
+    - CLI
+    - Colour
+    - Formatting
+    - Terminal
+  language: Python
+  organisation: Developers Toolbox
+  logo: assets/images/organisations/organisation-developers-toolbox-logo.png
+  logo_alt: Developers Toolbox
+  repository: https://github.com/lupaxa-developers-toolbox/ansicolour
+  banner: released
+  version: "0.1.0"
+  released_date: "2026-12-07T00:03:22"
+
 - id: anyenv
   published: true
   name: Anyenv
@@ -133,6 +156,30 @@
   banner: released
   version: "0.1.1"
   released_date: "2026-11-26T14:45:14"
+
+- id: aws-whoami
+  published: true
+  name: AWS Whoami
+  icon: material-source-repository
+  publish_date: "2026-12-06T19:55:24"
+  description: >-
+    Know who you are in AWS. Inspect your active identity, account, credential source, and session
+    expiration from the terminal.
+  categories:
+    - AWS
+    - Boto3
+    - CLI
+    - IAM
+    - Identity
+    - STS
+  language: Python
+  organisation: AWS Toolbox
+  logo: assets/images/organisations/organisation-aws-toolbox-logo.png
+  logo_alt: AWS Toolbox
+  repository: https://github.com/lupaxa-aws-toolbox/aws-whoami
+  banner: released
+  version: "0.1.0"
+  released_date: "2026-12-06T20:10:05"
 
 - id: backtrace-library
   published: true
