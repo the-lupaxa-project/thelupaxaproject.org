@@ -2742,6 +2742,29 @@
   version: "0.1.2"
   released_date: "2026-10-07T09:25:31"
 
+- id: proc-aquarium
+  published: true
+  name: Proc Aquarium
+  icon: material-source-repository
+  publish_date: "2026-12-07T10:32:25"
+  description: >-
+    A terminal process monitor that draws running processes as fish in an aquarium. You watch the
+    processes as fish instead of a process list.
+  categories:
+    - Aquarium
+    - CLI
+    - Process Monitor
+    - Psutil
+    - Terminal
+  language: Python
+  organisation: Workstation Toolbox
+  logo: assets/images/organisations/organisation-workstation-toolbox-logo.png
+  logo_alt: Workstation Toolbox
+  repository: https://github.com/lupaxa-workstation-toolbox/proc-aquarium
+  banner: released
+  version: "0.1.0"
+  released_date: "2026-12-07T13:00:45"
+
 - id: prompt-default-branch-commit
   published: true
   name: Prompt Default Branch Commit
