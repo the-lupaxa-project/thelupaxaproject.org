@@ -3778,6 +3778,30 @@
   version: "0.1.1"
   released_date: "2026-11-20T13:03:10"
 
+- id: terminal-theatre
+  published: true
+  name: Terminal Theatre
+  icon: material-source-repository
+  publish_date: "2026-12-07T16:55:51"
+  description: >-
+    An offline command-line theatre that produces convincing developer activity. None of that activity
+    does any work.
+  categories:
+    - After Hours
+    - Fun
+    - CLI
+    - Humor
+    - Offline
+    - Terminal
+  language: Python
+  organisation: After Hours
+  logo: assets/images/organisations/organisation-after-hours-logo.png
+  logo_alt: After Hours
+  repository: https://github.com/lupaxa-after-hours/terminal-theatre
+  banner: released
+  version: "0.1.0"
+  released_date: "2026-12-07T17:19:01"
+
 - id: text-analyse
   published: true
   name: Text Analyse
