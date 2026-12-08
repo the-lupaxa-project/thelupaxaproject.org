@@ -1107,10 +1107,10 @@
     - CLI
     - Favicon
   language: Python
-  organisation: Miscellaneous Toolbox
-  logo: assets/images/organisations/organisation-miscellaneous-toolbox-logo.png
-  logo_alt: Miscellaneous Toolbox
-  repository: https://github.com/lupaxa-miscellaneous-toolbox/favicon-generator
+  organisation: Web Toolbox
+  logo: assets/images/organisations/organisation-web-toolbox-logo.png
+  logo_alt: Web Toolbox
+  repository: https://github.com/lupaxa-web-toolbox/favicon-generator
   banner: released
   version: "0.1.7"
   released_date: "2026-10-07T09:20:00"
