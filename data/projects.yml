@@ -436,6 +436,30 @@
   version: "0.1.9"
   released_date: "2026-10-07T09:23:15"
 
+- id: chaos-proxy
+  published: true
+  name: Chaos Proxy
+  icon: material-source-repository
+  publish_date: "2026-12-08T09:31:14"
+  description: >-
+    An HTTP reverse proxy that injects faults into requests. Applications can be tested under
+    unreliable network conditions.
+  categories:
+    - Chaos Engineering
+    - CLI
+    - HTTP
+    - Proxy
+    - Testing
+  language: Python
+  organisation: Developers Toolbox
+  logo: assets/images/organisations/organisation-developers-toolbox-logo.png
+  logo_alt: Developers Toolbox
+  repository: https://github.com/lupaxa-developers-toolbox/chaos-proxy
+  documentation: https://chaos-proxy.thelupaxaproject.org/
+  banner: released
+  version: "0.1.0"
+  released_date: "2026-12-08T10:48:31"
+
 - id: chat-client
   published: true
   name: Chat Client
