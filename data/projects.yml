@@ -386,8 +386,8 @@
   documentation_label: Visit Site
   website: true
   banner: released
-  version: "0.1.6"
-  released_date: "2026-12-07T14:53:32"
+  version: "0.1.7"
+  released_date: "2026-12-08T15:55:46"
 
 - id: c-lint
   published: true
@@ -1846,8 +1846,8 @@
   logo_alt: Web Toolbox
   repository: https://github.com/lupaxa-web-toolbox/jantiscrape
   banner: released
-  version: "0.1.0"
-  released_date: "2026-12-07T14:35:55"
+  version: "0.1.1"
+  released_date: "2026-12-07T14:50:32"
 
 - id: javascript-lint
   published: true
@@ -2446,8 +2446,8 @@
   documentation_label: Visit Site
   website: true
   banner: released
-  version: "0.1.6"
-  released_date: "2026-12-07T15:03:04"
+  version: "0.1.7"
+  released_date: "2026-12-08T15:51:35"
 
 - id: package-autopsy
   published: true
