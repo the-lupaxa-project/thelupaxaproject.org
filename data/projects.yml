@@ -1112,8 +1112,8 @@
   logo_alt: Web Toolbox
   repository: https://github.com/lupaxa-web-toolbox/favicon-generator
   banner: released
-  version: "0.1.7"
-  released_date: "2026-10-07T09:20:00"
+  version: "0.1.8"
+  released_date: "2026-12-08T16:22:09"
 
 - id: file-recipe
   published: true
