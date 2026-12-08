@@ -1872,6 +1872,29 @@
   version: "0.1.0"
   released_date: "2026-10-09T11:18:48"
 
+- id: jcommand
+  published: true
+  name: jCommand
+  icon: material-source-repository
+  publish_date: "2026-12-08T15:17:05"
+  description: >-
+    A lightweight, extensible command palette for jQuery-powered websites and web applications. It
+    offers fuzzy search, automatic command discovery, keyboard shortcuts, nested commands, and
+    pluggable search providers.
+  categories:
+    - Command Palette
+    - jQuery
+    - Keyboard
+    - Web
+  language: JavaScript
+  organisation: Web Toolbox
+  logo: assets/images/organisations/organisation-web-toolbox-logo.png
+  logo_alt: Web Toolbox
+  repository: https://github.com/lupaxa-web-toolbox/jcommand
+  banner: released
+  version: "0.1.0"
+  released_date: "2026-12-08T15:36:18"
+
 - id: jenv
   published: true
   name: Jenv
@@ -2415,10 +2438,10 @@
     - Open Graph
     - Twitter Cards
   language: JavaScript
-  organisation: Developers Toolbox
-  logo: assets/images/organisations/organisation-developers-toolbox-logo.png
-  logo_alt: Developers Toolbox
-  repository: https://github.com/lupaxa-developers-toolbox/opengraphtester.com
+  organisation: Web Toolbox
+  logo: assets/images/organisations/organisation-web-toolbox-logo.png
+  logo_alt: Web Toolbox
+  repository: https://github.com/lupaxa-web-toolbox/opengraphtester.com
   documentation: https://opengraphtester.com/
   documentation_label: Visit Site
   website: true
