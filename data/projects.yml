@@ -1696,8 +1696,8 @@
   icon: material-source-repository
   publish_date: "2026-12-08T12:19:20"
   description: >-
-    How-to guides for The Lupaxa Project tools and workflows. The site collects those guides in one
-    place.
+    Practical how-to guides across tasks, tools, and technologies. Clear steps, useful tips, and real
+    examples for learning something new, solving a problem, or improving a skill you already have.
   categories:
     - Documentation
     - Guides
@@ -1710,7 +1710,8 @@
   documentation: https://howto.thelupaxaproject.org/
   documentation_label: Visit Site
   website: true
-  banner: in-development
+  banner: updated
+  released_date: "2026-12-08T13:51:16"
 
 - id: image-converter
   published: true
