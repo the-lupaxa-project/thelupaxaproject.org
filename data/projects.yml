@@ -1690,6 +1690,28 @@
   banner: updated
   released_date: "2026-12-07T14:56:41"
 
+- id: howto.thelupaxaproject.org
+  published: true
+  name: Howto
+  icon: material-source-repository
+  publish_date: "2026-12-08T12:19:20"
+  description: >-
+    How-to guides for The Lupaxa Project tools and workflows. The site collects those guides in one
+    place.
+  categories:
+    - Documentation
+    - Guides
+    - Howto
+    - MkDocs
+  organisation: The Lupaxa Project
+  logo: assets/images/organisations/organisation-the-lupaxa-project-logo.png
+  logo_alt: The Lupaxa Project
+  repository: https://github.com/the-lupaxa-project/howto.thelupaxaproject.org
+  documentation: https://howto.thelupaxaproject.org/
+  documentation_label: Visit Site
+  website: true
+  banner: in-development
+
 - id: image-converter
   published: true
   name: Image Converter
