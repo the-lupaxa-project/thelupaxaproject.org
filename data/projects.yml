@@ -3388,6 +3388,28 @@
   version: "0.1.7"
   released_date: "2026-11-11T09:34:03"
 
+- id: shamir-secret-sharing
+  published: true
+  name: Shamir Secret Sharing
+  icon: material-source-repository
+  publish_date: "2026-12-09T09:31:11"
+  description: >-
+    Split a secret into shares. Reconstruct it when a threshold of those shares is combined.
+  categories:
+    - CLI
+    - Cryptography
+    - Secret Sharing
+    - Security
+    - Shamir
+  language: Python
+  organisation: Security Toolbox
+  logo: assets/images/organisations/organisation-security-toolbox-logo.png
+  logo_alt: Security Toolbox
+  repository: https://github.com/lupaxa-security-toolbox/shamir-secret-sharing
+  banner: released
+  version: "0.1.0"
+  released_date: "2026-12-09T09:56:21"
+
 - id: shellcheck
   published: true
   name: ShellCheck
