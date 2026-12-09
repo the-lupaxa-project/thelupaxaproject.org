@@ -1892,8 +1892,8 @@
   logo_alt: Web Toolbox
   repository: https://github.com/lupaxa-web-toolbox/jcommand
   banner: released
-  version: "0.1.0"
-  released_date: "2026-12-08T15:36:18"
+  version: "0.1.1"
+  released_date: "2026-12-09T09:24:50"
 
 - id: jenv
   published: true
