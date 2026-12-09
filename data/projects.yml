@@ -2363,6 +2363,88 @@
   version: "0.1.6"
   released_date: "2026-10-07T09:15:32"
 
+- id: mysql-database-size
+  published: true
+  name: MySQL Database Size
+  icon: material-source-repository
+  publish_date: "2026-12-09T13:02:25"
+  description: >-
+    Report MySQL table row counts and storage size.
+  categories:
+    - CLI
+    - Database
+    - MySQL
+    - Python
+  organisation: Database Toolbox
+  logo: assets/images/organisations/organisation-database-toolbox-logo.png
+  logo_alt: Database Toolbox
+  repository: https://github.com/lupaxa-database-toolbox/mysql-database-size
+  banner: released
+  version: "0.1.0"
+  released_date: "2026-12-09T13:27:26"
+
+- id: mysql-describer
+  published: true
+  name: MySQL Describer
+  icon: material-source-repository
+  publish_date: "2026-12-09T13:02:37"
+  description: >-
+    Describe MySQL table columns, types, nullability, keys, and defaults.
+  categories:
+    - CLI
+    - Database
+    - MySQL
+    - Python
+  organisation: Database Toolbox
+  logo: assets/images/organisations/organisation-database-toolbox-logo.png
+  logo_alt: Database Toolbox
+  repository: https://github.com/lupaxa-database-toolbox/mysql-describer
+  banner: released
+  version: "0.1.0"
+  released_date: "2026-12-09T13:30:56"
+
+- id: mysql-migrations
+  published: true
+  name: MySQL Migrations
+  icon: material-source-repository
+  publish_date: "2026-12-09T13:02:49"
+  description: >-
+    Apply numbered SQL migration files to a MySQL or MariaDB database.
+  categories:
+    - CLI
+    - Database
+    - MariaDB
+    - Migrations
+    - MySQL
+    - Python
+  organisation: Database Toolbox
+  logo: assets/images/organisations/organisation-database-toolbox-logo.png
+  logo_alt: Database Toolbox
+  repository: https://github.com/lupaxa-database-toolbox/mysql-migrations
+  banner: released
+  version: "0.1.0"
+  released_date: "2026-12-09T13:31:16"
+
+- id: mysql-user-permissions
+  published: true
+  name: MySQL User Permissions
+  icon: material-source-repository
+  publish_date: "2026-12-09T13:03:02"
+  description: >-
+    List MySQL users and their global privileges.
+  categories:
+    - CLI
+    - Database
+    - MySQL
+    - Python
+  organisation: Database Toolbox
+  logo: assets/images/organisations/organisation-database-toolbox-logo.png
+  logo_alt: Database Toolbox
+  repository: https://github.com/lupaxa-database-toolbox/mysql-user-permissions
+  banner: released
+  version: "0.1.0"
+  released_date: "2026-12-09T13:31:31"
+
 - id: nagios-plugin-templates-bash
   published: true
   name: Nagios Bash Template
@@ -2826,6 +2908,87 @@
   banner: released
   version: "0.1.1"
   released_date: "2026-10-07T09:19:41"
+
+- id: postgresql-database-size
+  published: true
+  name: PostgreSQL Database Size
+  icon: material-source-repository
+  publish_date: "2026-12-09T13:03:13"
+  description: >-
+    Report PostgreSQL table row counts and storage size.
+  categories:
+    - CLI
+    - Database
+    - PostgreSQL
+    - Python
+  organisation: Database Toolbox
+  logo: assets/images/organisations/organisation-database-toolbox-logo.png
+  logo_alt: Database Toolbox
+  repository: https://github.com/lupaxa-database-toolbox/postgresql-database-size
+  banner: released
+  version: "0.1.0"
+  released_date: "2026-12-09T13:35:49"
+
+- id: postgresql-describer
+  published: true
+  name: PostgreSQL Describer
+  icon: material-source-repository
+  publish_date: "2026-12-09T13:03:24"
+  description: >-
+    Describe PostgreSQL table columns, types, nullability, and defaults.
+  categories:
+    - CLI
+    - Database
+    - PostgreSQL
+    - Python
+  organisation: Database Toolbox
+  logo: assets/images/organisations/organisation-database-toolbox-logo.png
+  logo_alt: Database Toolbox
+  repository: https://github.com/lupaxa-database-toolbox/postgresql-describer
+  banner: released
+  version: "0.1.0"
+  released_date: "2026-12-09T13:54:59"
+
+- id: postgresql-migrations
+  published: true
+  name: PostgreSQL Migrations
+  icon: material-source-repository
+  publish_date: "2026-12-09T13:03:36"
+  description: >-
+    Apply numbered SQL migration files to a PostgreSQL database.
+  categories:
+    - CLI
+    - Database
+    - Migrations
+    - PostgreSQL
+    - Python
+  organisation: Database Toolbox
+  logo: assets/images/organisations/organisation-database-toolbox-logo.png
+  logo_alt: Database Toolbox
+  repository: https://github.com/lupaxa-database-toolbox/postgresql-migrations
+  banner: released
+  version: "0.1.0"
+  released_date: "2026-12-09T13:57:49"
+
+- id: postgresql-user-permissions
+  published: true
+  name: PostgreSQL User Permissions
+  icon: material-source-repository
+  publish_date: "2026-12-09T13:03:48"
+  description: >-
+    List PostgreSQL users, roles, and privileges.
+  categories:
+    - CLI
+    - Database
+    - PostgreSQL
+    - Python
+  organisation: Database Toolbox
+  logo: assets/images/organisations/organisation-database-toolbox-logo.png
+  logo_alt: Database Toolbox
+  repository: https://github.com/lupaxa-database-toolbox/postgresql-user-permissions
+  banner: released
+  version: "0.1.0"
+  released_date: "2026-12-09T13:58:58"
 
 - id: powershell-linter
   published: true
@@ -3641,6 +3804,87 @@
   banner: released
   version: "0.1.6"
   released_date: "2026-10-07T09:23:29"
+
+- id: sqlite-database-size
+  published: true
+  name: SQLite Database Size
+  icon: material-source-repository
+  publish_date: "2026-12-09T13:03:59"
+  description: >-
+    Report SQLite table row counts and an estimated storage size.
+  categories:
+    - CLI
+    - Database
+    - Python
+    - SQLite
+  organisation: Database Toolbox
+  logo: assets/images/organisations/organisation-database-toolbox-logo.png
+  logo_alt: Database Toolbox
+  repository: https://github.com/lupaxa-database-toolbox/sqlite-database-size
+  banner: released
+  version: "0.1.0"
+  released_date: "2026-12-09T14:00:38"
+
+- id: sqlite-describer
+  published: true
+  name: SQLite Describer
+  icon: material-source-repository
+  publish_date: "2026-12-09T13:04:12"
+  description: >-
+    Describe SQLite table columns, types, nullability, keys, and defaults.
+  categories:
+    - CLI
+    - Database
+    - Python
+    - SQLite
+  organisation: Database Toolbox
+  logo: assets/images/organisations/organisation-database-toolbox-logo.png
+  logo_alt: Database Toolbox
+  repository: https://github.com/lupaxa-database-toolbox/sqlite-describer
+  banner: released
+  version: "0.1.0"
+  released_date: "2026-12-09T14:02:30"
+
+- id: sqlite-migrations
+  published: true
+  name: SQLite Migrations
+  icon: material-source-repository
+  publish_date: "2026-12-09T13:04:24"
+  description: >-
+    Apply numbered SQL migration files to a SQLite database.
+  categories:
+    - CLI
+    - Database
+    - Migrations
+    - Python
+    - SQLite
+  organisation: Database Toolbox
+  logo: assets/images/organisations/organisation-database-toolbox-logo.png
+  logo_alt: Database Toolbox
+  repository: https://github.com/lupaxa-database-toolbox/sqlite-migrations
+  banner: released
+  version: "0.1.0"
+  released_date: "2026-12-09T14:04:06"
+
+- id: sqlite-user-permissions
+  published: true
+  name: SQLite User Permissions
+  icon: material-source-repository
+  publish_date: "2026-12-09T13:04:37"
+  description: >-
+    Report that SQLite has no user roles or privileges.
+  categories:
+    - CLI
+    - Database
+    - Python
+    - SQLite
+  organisation: Database Toolbox
+  logo: assets/images/organisations/organisation-database-toolbox-logo.png
+  logo_alt: Database Toolbox
+  repository: https://github.com/lupaxa-database-toolbox/sqlite-user-permissions
+  banner: released
+  version: "0.1.0"
+  released_date: "2026-12-09T14:09:31"
 
 - id: ssh-doctor
   published: true
