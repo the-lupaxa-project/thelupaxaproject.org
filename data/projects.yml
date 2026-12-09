@@ -529,6 +529,26 @@
   version: "0.1.8"
   released_date: "2026-10-07T09:19:07"
 
+- id: check-prerequisite
+  published: true
+  name: Check Prerequisite
+  icon: material-source-repository
+  publish_date: "2026-12-09T11:35:26"
+  description: >-
+    Check that required commands are installed. The check returns the path of each one.
+  categories:
+    - Library
+    - Prerequisites
+    - Subprocess
+  language: Python
+  organisation: Developers Toolbox
+  logo: assets/images/organisations/organisation-developers-toolbox-logo.png
+  logo_alt: Developers Toolbox
+  repository: https://github.com/lupaxa-developers-toolbox/check-prerequisite
+  banner: released
+  version: "0.1.0"
+  released_date: "2026-12-09T11:53:25"
+
 - id: cms-detection
   published: true
   name: CMS Detection
@@ -2856,6 +2876,26 @@
   banner: released
   version: "0.1.1"
   released_date: "2026-12-07T13:09:56"
+
+- id: profiles-config
+  published: true
+  name: Profiles Config
+  icon: material-source-repository
+  publish_date: "2026-12-09T11:52:54"
+  description: >-
+    Load profile configuration files. Each profile comes back as key-value pairs.
+  categories:
+    - Configuration
+    - Library
+    - Profiles
+  language: Python
+  organisation: Developers Toolbox
+  logo: assets/images/organisations/organisation-developers-toolbox-logo.png
+  logo_alt: Developers Toolbox
+  repository: https://github.com/lupaxa-developers-toolbox/profiles-config
+  banner: released
+  version: "0.1.0"
+  released_date: "2026-12-09T12:09:34"
 
 - id: prompt-default-branch-commit
   published: true
