@@ -181,6 +181,29 @@
   version: "0.1.0"
   released_date: "2026-12-06T20:10:05"
 
+- id: baby-name-generator
+  published: true
+  name: Baby Name Generator
+  icon: material-source-repository
+  publish_date: "2026-12-10T16:57:56"
+  description: >-
+    A small library and command-line tool that suggests baby names by gender, style, and starting
+    letter. You pick those three, and it offers names that match.
+  categories:
+    - After Hours
+    - Fun
+    - Baby Names
+    - CLI
+    - Library
+  language: Python
+  organisation: After Hours
+  logo: assets/images/organisations/organisation-after-hours-logo.png
+  logo_alt: After Hours
+  repository: https://github.com/lupaxa-after-hours/baby-name-generator
+  banner: released
+  version: "0.1.0"
+  released_date: "2026-12-10T17:52:52"
+
 - id: backtrace-library
   published: true
   name: Backtrace Library
