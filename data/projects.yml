@@ -2618,6 +2618,31 @@
   version: "0.1.7"
   released_date: "2026-12-08T15:51:35"
 
+- id: over-engineer
+  published: true
+  name: Over Engineer
+  icon: material-source-repository
+  publish_date: "2026-12-14T11:57:16"
+  description: >-
+    An offline command-line generator of satirical enterprise architectures. It aims them at simple
+    problems.
+  categories:
+    - After Hours
+    - Fun
+    - Architecture
+    - CLI
+    - Humor
+    - Offline
+    - Satire
+  language: Python
+  organisation: After Hours
+  logo: assets/images/organisations/organisation-after-hours-logo.png
+  logo_alt: After Hours
+  repository: https://github.com/lupaxa-after-hours/over-engineer
+  banner: released
+  version: "0.1.0"
+  released_date: "2026-12-14T12:28:53"
+
 - id: package-autopsy
   published: true
   name: Package Autopsy
