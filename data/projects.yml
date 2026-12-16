@@ -4316,6 +4316,31 @@
   version: "0.1.1"
   released_date: "2026-11-20T13:03:10"
 
+- id: term-quest
+  published: true
+  name: Term Quest
+  icon: material-source-repository
+  publish_date: "2026-12-16T15:09:42"
+  description: >-
+    An offline interactive fiction engine. It runs declarative text adventures.
+  categories:
+    - After Hours
+    - Fun
+    - CLI
+    - Game
+    - Interactive Fiction
+    - Offline
+    - Text Adventure
+  language: Python
+  organisation: After Hours
+  logo: assets/images/organisations/organisation-after-hours-logo.png
+  logo_alt: After Hours
+  repository: https://github.com/lupaxa-after-hours/term-quest
+  documentation: https://term-quest.thelupaxaproject.org/
+  banner: released
+  version: "0.1.0"
+  released_date: "2026-12-16T16:10:17"
+
 - id: terminal-theatre
   published: true
   name: Terminal Theatre
