@@ -3440,6 +3440,30 @@
   version: "0.1.0"
   released_date: "2026-12-10T10:09:09"
 
+- id: pyscope
+  published: true
+  name: Pyscope
+  icon: material-source-repository
+  publish_date: "2026-12-16T19:49:24"
+  description: >-
+    Declare execution policies for Python. Enforce those policies and analyse them.
+  categories:
+    - Circuit Breaker
+    - CLI
+    - Execution Policy
+    - Library
+    - Rate Limiting
+    - Retry
+  language: Python
+  organisation: Developers Toolbox
+  logo: assets/images/organisations/organisation-developers-toolbox-logo.png
+  logo_alt: Developers Toolbox
+  repository: https://github.com/lupaxa-developers-toolbox/pyscope
+  documentation: https://pyscope.thelupaxaproject.org/
+  banner: released
+  version: "0.1.0"
+  released_date: "2026-12-16T21:27:52"
+
 - id: qrcode-generator
   published: true
   name: QR Code Generator
@@ -3592,8 +3616,8 @@
   logo_alt: The Lupaxa Project
   repository: https://github.com/the-lupaxa-project/workflows
   banner: released
-  version: "0.1.31"
-  released_date: "2026-12-07T14:15:58"
+  version: "0.1.33"
+  released_date: "2026-12-16T21:42:40"
 
 - id: rubocop
   published: true
