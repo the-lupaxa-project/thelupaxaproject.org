@@ -1266,8 +1266,8 @@
   logo_alt: Actions Toolbox
   repository: https://github.com/lupaxa-actions-toolbox/get-language-versions
   banner: released
-  version: "0.1.5"
-  released_date: "2026-11-26T12:39:06"
+  version: "0.1.6"
+  released_date: "2026-12-16T14:39:09"
 
 - id: ghcr-intel
   published: true
@@ -4075,6 +4075,28 @@
   banner: released
   version: "0.1.0"
   released_date: "2026-11-06T16:33:42"
+
+- id: string-forge
+  published: true
+  name: String Forge
+  icon: material-source-repository
+  publish_date: "2026-12-16T13:25:27"
+  description: >-
+    Generate structured text from grammars, templates, and rules.
+  categories:
+    - CLI
+    - Grammar
+    - Library
+    - Text Generation
+  language: Python
+  organisation: Developers Toolbox
+  logo: assets/images/organisations/organisation-developers-toolbox-logo.png
+  logo_alt: Developers Toolbox
+  repository: https://github.com/lupaxa-developers-toolbox/string-forge
+  documentation: https://string-forge.thelupaxaproject.org/
+  banner: released
+  version: "0.1.0"
+  released_date: "2026-12-16T14:47:18"
 
 - id: swiftenv
   published: true
