@@ -659,6 +659,27 @@
   version: "0.1.0"
   released_date: "2026-11-18T17:53:46"
 
+- id: contract-kit
+  published: true
+  name: Contract Kit
+  icon: material-source-repository
+  publish_date: "2026-12-16T17:05:23"
+  description: >-
+    Declare behavioural contracts for Python. Enforce those contracts and analyse them.
+  categories:
+    - CLI
+    - Contracts
+    - Design by Contract
+    - Library
+  language: Python
+  organisation: Developers Toolbox
+  logo: assets/images/organisations/organisation-developers-toolbox-logo.png
+  logo_alt: Developers Toolbox
+  repository: https://github.com/lupaxa-developers-toolbox/contract-kit
+  banner: released
+  version: "0.1.0"
+  released_date: "2026-12-16T18:04:06"
+
 - id: convert-size
   published: true
   name: Convert Size
