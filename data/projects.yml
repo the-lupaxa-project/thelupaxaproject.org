@@ -1136,6 +1136,30 @@
   version: "0.1.2"
   released_date: "2026-11-26T13:44:40"
 
+- id: exitpoint
+  published: true
+  name: Exitpoint
+  icon: material-source-repository
+  publish_date: "2026-12-28T20:26:11"
+  description: >-
+    Coordinate application shutdown, resource cleanup, and dependency-aware termination. Shutdown
+    follows those dependencies so cleanup happens in order.
+  categories:
+    - Asyncio
+    - Cleanup
+    - CLI
+    - Library
+    - Shutdown
+  language: Python
+  organisation: Developers Toolbox
+  logo: assets/images/organisations/organisation-developers-toolbox-logo.png
+  logo_alt: Developers Toolbox
+  repository: https://github.com/lupaxa-developers-toolbox/exitpoint
+  documentation: https://exitpoint.thelupaxaproject.org/
+  banner: released
+  version: "0.1.0"
+  released_date: "2026-12-28T20:59:45"
+
 - id: expired
   published: true
   name: Expired
@@ -4409,6 +4433,31 @@
   banner: released
   version: "0.1.0"
   released_date: "2026-12-07T17:19:01"
+
+- id: terminalboard
+  published: true
+  name: Terminalboard
+  icon: material-source-repository
+  publish_date: "2026-12-28T19:43:59"
+  description: >-
+    Build configurable terminal information boards from widgets, layouts, and themes. You choose the
+    widgets, the layout, and the theme for each board.
+  categories:
+    - CLI
+    - Dashboard
+    - Terminal
+    - Themes
+    - TUI
+    - Widgets
+  language: Python
+  organisation: Workstation Toolbox
+  logo: assets/images/organisations/organisation-workstation-toolbox-logo.png
+  logo_alt: Workstation Toolbox
+  repository: https://github.com/lupaxa-workstation-toolbox/terminalboard
+  documentation: https://terminalboard.thelupaxaproject.org/
+  banner: released
+  version: "0.1.0"
+  released_date: "2026-12-28T20:22:15"
 
 - id: text-analyse
   published: true
