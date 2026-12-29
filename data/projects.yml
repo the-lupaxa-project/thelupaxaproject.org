@@ -2821,6 +2821,27 @@
   version: "0.1.1"
   released_date: "2026-11-26T14:00:04"
 
+- id: password-generator
+  published: true
+  name: Password Generator
+  icon: material-source-repository
+  publish_date: "2026-12-29T19:20:19"
+  description: >-
+    Generate passwords with optional class rules and strength scoring. You can require character
+    classes, and the tool can score the result.
+  categories:
+    - CLI
+    - Password
+    - Security
+  language: Python
+  organisation: Security Toolbox
+  logo: assets/images/organisations/organisation-security-toolbox-logo.png
+  logo_alt: Security Toolbox
+  repository: https://github.com/lupaxa-security-toolbox/password-generator
+  banner: released
+  version: "0.1.0"
+  released_date: "2026-12-29T19:54:36"
+
 - id: password-strength-checker
   published: true
   name: Password Strength Checker
