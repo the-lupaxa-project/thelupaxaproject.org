@@ -272,6 +272,27 @@
   version: "0.1.8"
   released_date: "2026-10-07T09:24:46"
 
+- id: bash-colour-include
+  published: true
+  name: Bash Colour Include
+  icon: material-source-repository
+  publish_date: "2026-12-29T17:15:21"
+  description: >-
+    A sourceable Bash include that exports terminal colour and attribute codes. Scripts pick those
+    codes up by sourcing the include.
+  categories:
+    - Bash
+    - Colours
+    - Terminal
+  language: Shell
+  organisation: Developers Toolbox
+  logo: assets/images/organisations/organisation-developers-toolbox-logo.png
+  logo_alt: Developers Toolbox
+  repository: https://github.com/lupaxa-developers-toolbox/bash-colour-include
+  banner: released
+  version: "0.1.0"
+  released_date: "2026-12-29T17:25:08"
+
 - id: bash-colour-testcard
   published: true
   name: Bash Colour Testcard
