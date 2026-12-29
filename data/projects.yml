@@ -2709,6 +2709,27 @@
   version: "0.1.7"
   released_date: "2026-12-08T15:51:35"
 
+- id: os-detect
+  published: true
+  name: OS Detect
+  icon: material-source-repository
+  publish_date: "2026-12-29T17:31:23"
+  description: >-
+    A sourceable Bash include that detects the host operating system. Scripts learn whether they are
+    on Linux or macOS by sourcing the include.
+  categories:
+    - Bash
+    - Linux
+    - macOS
+  language: Shell
+  organisation: Developers Toolbox
+  logo: assets/images/organisations/organisation-developers-toolbox-logo.png
+  logo_alt: Developers Toolbox
+  repository: https://github.com/lupaxa-developers-toolbox/os-detect
+  banner: released
+  version: "0.1.0"
+  released_date: "2026-12-29T18:07:42"
+
 - id: over-engineer
   published: true
   name: Over Engineer
