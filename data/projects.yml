@@ -1844,6 +1844,26 @@
   banner: updated
   released_date: "2026-12-21T04:22:05"
 
+- id: human-duration
+  published: true
+  name: Human Duration
+  icon: material-source-repository
+  publish_date: "2026-12-29T18:23:11"
+  description: >-
+    Format a duration in seconds as human-readable text. A count of seconds becomes a phrase a person
+    can read.
+  categories:
+    - CLI
+    - Duration
+  language: Python
+  organisation: Developers Toolbox
+  logo: assets/images/organisations/organisation-developers-toolbox-logo.png
+  logo_alt: Developers Toolbox
+  repository: https://github.com/lupaxa-developers-toolbox/human-duration
+  banner: released
+  version: "0.1.0"
+  released_date: "2026-12-29T19:02:38"
+
 - id: image-converter
   published: true
   name: Image Converter
