@@ -316,6 +316,26 @@
   version: "0.1.1"
   released_date: "2026-10-07T09:16:00"
 
+- id: bash-script-template
+  published: true
+  name: Bash Script Template
+  icon: material-source-repository
+  publish_date: "2026-12-29T20:04:52"
+  description: >-
+    A Bash starter with CLI parsing, colour, prereqs, traps, and rollback. Edit that starter into the
+    script you need.
+  categories:
+    - Bash
+    - Template
+  language: Shell
+  organisation: Developers Toolbox
+  logo: assets/images/organisations/organisation-developers-toolbox-logo.png
+  logo_alt: Developers Toolbox
+  repository: https://github.com/lupaxa-developers-toolbox/bash-script-template
+  banner: released
+  version: "0.1.0"
+  released_date: "2026-12-29T20:58:30"
+
 - id: basic-cli-chatbot
   published: true
   name: Basic CLI Chatbot
