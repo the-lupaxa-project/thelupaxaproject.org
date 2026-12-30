@@ -2179,6 +2179,30 @@
   version: "0.1.0"
   released_date: "2026-12-30T15:20:40"
 
+- id: knights-tour
+  published: true
+  name: Knight's Tour
+  icon: material-source-repository
+  publish_date: "2026-12-30T15:33:35"
+  description: >-
+    A small library and command-line tool that solves the knight's tour puzzle. It finds a sequence of
+    moves that takes a knight to every square on the board exactly once.
+  categories:
+    - After Hours
+    - Fun
+    - Backtracking
+    - CLI
+    - Knight's Tour
+    - Library
+  language: Python
+  organisation: After Hours
+  logo: assets/images/organisations/organisation-after-hours-logo.png
+  logo_alt: After Hours
+  repository: https://github.com/lupaxa-after-hours/knights-tour
+  banner: released
+  version: "0.1.0"
+  released_date: "2026-12-30T15:51:43"
+
 - id: kubectlenv
   published: true
   name: Kubectlenv
@@ -2725,6 +2749,30 @@
   banner: released
   version: "0.1.1"
   released_date: "2026-11-20T12:15:23"
+
+- id: nqueens
+  published: true
+  name: N-Queens
+  icon: material-source-repository
+  publish_date: "2026-12-30T15:22:28"
+  description: >-
+    A small library and command-line tool that solves the N-Queens puzzle. It uses backtracking to
+    place the queens on the board so that none of them attack each other.
+  categories:
+    - After Hours
+    - Fun
+    - Backtracking
+    - CLI
+    - Library
+    - N-Queens
+  language: Python
+  organisation: After Hours
+  logo: assets/images/organisations/organisation-after-hours-logo.png
+  logo_alt: After Hours
+  repository: https://github.com/lupaxa-after-hours/nqueens
+  banner: released
+  version: "0.1.0"
+  released_date: "2026-12-30T15:34:59"
 
 - id: number-oddities
   published: true
