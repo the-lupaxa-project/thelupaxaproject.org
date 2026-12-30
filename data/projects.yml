@@ -3881,6 +3881,28 @@
   version: "0.1.0"
   released_date: "2026-11-06T18:17:11"
 
+- id: security-headers
+  published: true
+  name: Security Headers
+  icon: material-source-repository
+  publish_date: "2026-12-30T11:36:59"
+  description: >-
+    Inspect the HTTP security headers of a website. The command-line report shows what those headers
+    say about the site.
+  categories:
+    - CLI
+    - HTTP
+    - Security
+    - Security Headers
+  language: Python
+  organisation: Security Toolbox
+  logo: assets/images/organisations/organisation-security-toolbox-logo.png
+  logo_alt: Security Toolbox
+  repository: https://github.com/lupaxa-security-toolbox/security-headers
+  banner: released
+  version: "0.1.0"
+  released_date: "2026-12-30T12:52:47"
+
 - id: setup-git-hooks
   published: true
   name: Setup Git Hooks
