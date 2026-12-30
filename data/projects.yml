@@ -2155,6 +2155,30 @@
   version: "0.1.0"
   released_date: "2026-12-16T10:23:57"
 
+- id: kms-vault
+  published: true
+  name: KMS Vault
+  icon: material-source-repository
+  publish_date: "2026-12-30T14:35:40"
+  description: >-
+    Encrypt and decrypt secrets from the terminal with AWS KMS. One command-line tool handles both
+    locking secrets away and reading them back.
+  categories:
+    - AWS
+    - Boto3
+    - CLI
+    - Encryption
+    - KMS
+    - Secrets
+  language: Python
+  organisation: AWS Toolbox
+  logo: assets/images/organisations/organisation-aws-toolbox-logo.png
+  logo_alt: AWS Toolbox
+  repository: https://github.com/lupaxa-aws-toolbox/kms-vault
+  banner: released
+  version: "0.1.0"
+  released_date: "2026-12-30T15:20:40"
+
 - id: kubectlenv
   published: true
   name: Kubectlenv
