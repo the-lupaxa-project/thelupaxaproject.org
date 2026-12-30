@@ -3084,6 +3084,28 @@
   version: "0.1.5"
   released_date: "2026-10-07T09:23:01"
 
+- id: port-scanner
+  published: true
+  name: Port Scanner
+  icon: material-source-repository
+  publish_date: "2026-12-30T13:05:41"
+  description: >-
+    Scan hosts for open TCP ports from the command line. The report shows the state of the ports on
+    each host.
+  categories:
+    - CLI
+    - Port Scanner
+    - Security
+    - TCP
+  language: Python
+  organisation: Security Toolbox
+  logo: assets/images/organisations/organisation-security-toolbox-logo.png
+  logo_alt: Security Toolbox
+  repository: https://github.com/lupaxa-security-toolbox/port-scanner
+  banner: released
+  version: "0.1.0"
+  released_date: "2026-12-30T14:31:44"
+
 - id: pomodoro
   published: true
   name: Pomodoro
